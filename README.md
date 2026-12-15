@@ -6,7 +6,7 @@ This repository contains my web development practice work and projects. It is cr
 ## Technologies Used
 - HTML5
 - CSS3
-- JavaScript
+  
 
 ## Topics Covered
 - Basic HTML structure
@@ -14,8 +14,7 @@ This repository contains my web development practice work and projects. It is cr
 - Forms and input elements
 - CSS styling
 - Web page layouts
-- JavaScript basics
-- DOM manipulation
+
 
 
 
